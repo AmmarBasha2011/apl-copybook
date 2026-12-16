@@ -1,0 +1,20 @@
+{
+  "name": "copybook",
+  "package": "copybook",
+  "version": "1.0.0",
+  "title": "مكتبة copybook للغة APL",
+  "description": "مكتبة copybook للغة APL. كلمات عربية للغة APL تلف حزمة copybook.",
+  "entry": "copybook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "copybook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "copybook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-copybook"
+}
